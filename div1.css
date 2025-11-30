@@ -1,0 +1,151 @@
+.main1{
+    display: flex;
+    justify-content: center;
+}
+
+.main{
+    border: 3px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 1000px;
+    width: 600px;   
+}
+
+.row1{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.a{
+    border: 2px solid black;
+    display: flex;
+    justify-content: space-around;
+    height: 20px;
+    width: 100px;
+    text-align: center;
+    align-items: center;
+}
+
+.b{
+    
+    display: flex;
+    justify-content: space-around;
+     height: 20px;
+    width: 100px;
+    text-align: center;
+    align-items: center;
+}
+
+.c{
+   
+    display: flex;
+    justify-content: space-around;
+ height: 20px;
+    width: 100px;
+    text-align: center;
+    align-items: center;
+}
+
+.d{
+    
+    display: flex;
+    justify-content: space-around;
+    height: 20px;
+    width: 100px;
+    text-align: center;
+    align-items: center;
+}
+
+.row2{
+    display: flex;
+    justify-content: space-around;
+}
+
+.e{
+    border: 3px solid black;
+    justify-content: space-around;
+    height: 150px;
+    width:  450px;
+    display: flex;
+     text-align: center;
+    align-items: center;
+}
+
+.row3{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+}
+
+.f{
+    border: 3px solid black;
+    height: 150px;
+    width: 150px;
+    display: flex;
+    justify-content: space-around;
+     text-align: center;
+    align-items: center;
+}
+
+.g{
+    border: 3px solid black;
+    height: 150px;
+    width: 150px;
+    display: flex;
+    justify-content: space-around;
+     text-align: center;
+    align-items: center;
+}
+
+.h{
+    border: 3px solid black;
+    height: 150px;
+    width: 150px;
+    display: flex;
+    justify-content: space-around;
+     text-align: center;
+    align-items: center;
+}
+
+.div4{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.i{
+    border: 3px solid black;
+    height: 150px;
+    width: 250px;
+    display: flex;
+    justify-content: space-around;
+     text-align: center;
+    align-items: center;
+}
+
+.j{
+    
+    height: 150px;
+    width: 250px;
+    display: flex;
+    justify-content: space-around;
+     text-align: center;
+    align-items: center;
+}
+
+.div5{
+    display: flex;
+    justify-content: center;
+}
+
+.k{
+    border: 3px solid black;
+    height: 150px;
+    width: 550px;
+    display: flex;
+    justify-content: space-around;
+     text-align: center;
+    align-items: center;
+}
